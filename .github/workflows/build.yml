@@ -4,6 +4,9 @@ push:
 branches: [ "main" ]
 workflow_dispatch:
 jobs:
+defaults:
+run:
+working-directory: abinashgrg
 build:
 runs-on: ubuntu-latest
 steps:
